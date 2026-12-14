@@ -3,5 +3,6 @@ Nhóm mình làm đề tài về quản lý thư viện sách, có đầy đủ 
 cách sử dụng:
 - tải file testToan.cpp về
 - tải file ThuVienSachCuaNhom1.txt về
+
 (*) lưu ý, khi tải 2 file về thì 2 file testToan.cpp và file ThuVienSachCuaNhom1.txt phải chung một folder thì code .cpp mới đọc được thư viện
 - sau đó mở code qua phần mềm devC++,... để chạy code
